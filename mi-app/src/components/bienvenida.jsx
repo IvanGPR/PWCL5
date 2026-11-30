@@ -7,24 +7,23 @@ export default function Bienvenida() {
         >
 
             <div className="max-w-7xl 3xl:max-w-screen-2xl
-                            mx-auto px-4 py-12
-                            md:px-gutter md:py-20
-                            flex flex-col lg:flex-row
+                            mx-auto px-margen py-seccion
+                            md:px-gutter md:py-seccion-amplia
+                            grid grid-cols-1 md:grid-cols-2
                             items-center gap-gutter">
 
                 {/* Texto de bienvenida */}
-                <div className="w-full lg:w-3/5
-                                text-center lg:text-left">
+                <div className="text-center md:text-left">
 
                     <span className="inline-block
                                      bg-acento text-tinta
-                                     rounded-full px-4 py-2
+                                     rounded-full px-margen py-compacto
                                      text-xs sm:text-sm font-bold">
                         Pequeños juguetes, grandes historias
                     </span>
 
-                    <h1 className="mt-6 text-3xl sm:text-5xl
-                                   md:text-6xl 3xl:text-7xl
+                    <h1 className="mt-gutter text-3xl sm:text-4xl
+                                   lg:text-5xl 3xl:text-6xl
                                    font-bold leading-tight
                                    tracking-tight">
 
@@ -36,8 +35,8 @@ export default function Bienvenida() {
 
                     </h1>
 
-                    <p className="max-w-xl mx-auto lg:mx-0
-                                  mt-6 text-base md:text-lg
+                    <p className="max-w-xl mx-auto md:mx-0
+                                  mt-gutter text-base md:text-lg
                                   text-secundario leading-relaxed">
 
                         Descubre un universo de colores,
@@ -51,7 +50,7 @@ export default function Bienvenida() {
                         href="#juguetes"
                         className="inline-flex items-center
                                    justify-center gap-3
-                                   mt-8 px-6 py-3 min-h-11
+                                   mt-gutter px-gutter py-3 min-h-11
                                    rounded-full font-bold
                                    bg-marca text-sobre-marca
                                    hover:bg-marca-hover
@@ -67,8 +66,8 @@ export default function Bienvenida() {
 
                     {/* Características */}
                     <div className="flex flex-wrap items-center
-                                    justify-center lg:justify-start
-                                    gap-4 mt-8 text-sm text-secundario">
+                                    justify-center md:justify-start
+                                    gap-margen mt-gutter text-sm text-secundario">
 
                         <span>✓ Diversión para todos</span>
                         <span>✓ Aprende jugando</span>
@@ -78,14 +77,14 @@ export default function Bienvenida() {
                 </div>
 
                 {/* Oso de peluche */}
-                <div className="w-full lg:w-2/5
-                                flex items-center justify-center">
+                <div className="flex items-center justify-center">
 
                     <div className="size-56 sm:size-72
                                     lg:size-80 3xl:size-96
                                     rounded-full bg-construccion
                                     flex items-center justify-center
-                                    shadow-lg dark:shadow-none">
+                                    shadow-lg dark:shadow-none
+                                    dark:border-2 dark:border-borde">
 
                         <span
                             aria-hidden="true"

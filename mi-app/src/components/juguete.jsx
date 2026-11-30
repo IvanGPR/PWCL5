@@ -12,16 +12,17 @@ export default function Juguete({
                             bg-tarjeta border border-borde
                             rounded-card overflow-hidden
                             shadow-sm hover:shadow-xl
+                            dark:shadow-none dark:hover:border-marca
                             motion-safe:transition-shadow duration-300">
 
             {/* Imagen del juguete */}
             <div className={`${color} relative overflow-hidden
                              h-48 sm:h-56 lg:h-64
-                             flex items-center justify-center p-6`}>
+                             flex items-center justify-center p-gutter`}>
 
                 {/* Categoría del juguete */}
-                <span className="absolute top-4 left-4
-                                 bg-fondo text-texto
+                <span className="absolute top-margen left-margen
+                                 bg-fondo text-texto dark:bg-tarjeta
                                  rounded-full px-3 py-1
                                  text-xs font-bold">
                     {categoria}
@@ -40,7 +41,7 @@ export default function Juguete({
             </div>
 
             {/* Información del juguete */}
-            <div className="flex flex-col grow gap-3 p-gutter">
+            <div className="flex flex-col grow gap-compacto p-gutter">
 
                 <h3 className="text-xl font-bold
                                group-hover:text-marca
@@ -55,7 +56,7 @@ export default function Juguete({
                 </p>
 
                 {/* Precio alineado en la parte inferior */}
-                <div className="mt-auto pt-4
+                <div className="mt-auto pt-margen
                                 flex items-center justify-between
                                 border-t border-borde">
 

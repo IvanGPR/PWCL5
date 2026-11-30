@@ -4,7 +4,7 @@ export default function PiePagina() {
         <footer className="bg-tarjeta border-t border-borde">
 
             <div className="max-w-7xl 3xl:max-w-screen-2xl
-                            mx-auto px-4 md:px-gutter py-8
+                            mx-auto px-margen md:px-gutter py-gutter
                             flex flex-col md:flex-row
                             items-center justify-between
                             gap-gutter text-center md:text-left">
@@ -16,7 +16,7 @@ export default function PiePagina() {
                         ToyRust
                     </span>
 
-                    <p className="mt-2 text-sm text-secundario">
+                    <p className="mt-compacto text-sm text-secundario">
                         Pequeños juguetes, grandes historias.
                     </p>
 

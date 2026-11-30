@@ -7,15 +7,15 @@ export default function Catalogo() {
         <section
             id="juguetes"
             className="max-w-7xl 3xl:max-w-screen-2xl
-                       mx-auto px-4 py-12
-                       md:px-gutter md:py-20
+                       mx-auto px-margen py-seccion
+                       md:px-gutter md:py-seccion-amplia
                        scroll-mt-32"
         >
 
             {/* Cabecera del catálogo */}
             <div className="flex flex-col md:flex-row
                             md:items-end md:justify-between
-                            gap-gutter mb-10">
+                            gap-gutter mb-gutter">
 
                 <div>
 
@@ -27,7 +27,7 @@ export default function Catalogo() {
 
                     </span>
 
-                    <h2 className="mt-2 text-3xl md:text-4xl
+                    <h2 className="mt-compacto text-3xl md:text-4xl
                                    font-bold">
 
                         Encuentra tu próxima aventura

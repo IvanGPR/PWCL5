@@ -27,15 +27,17 @@ export default function Nosotros() {
     return (
         <section
             id="nosotros"
-            className="bg-superficie py-12 md:py-20
+            className="bg-superficie py-seccion md:py-seccion-amplia
                        scroll-mt-32"
         >
 
             <div className="max-w-7xl 3xl:max-w-screen-2xl
-                            mx-auto px-4 md:px-gutter">
+                            mx-auto px-margen md:px-gutter
+                            grid grid-cols-1 lg:grid-cols-2
+                            items-center gap-gutter">
 
                 {/* Presentación de la tienda */}
-                <div className="text-center">
+                <div className="text-center lg:text-left">
 
                     <span className="text-sm font-bold
                                      uppercase tracking-wide
@@ -52,7 +54,7 @@ export default function Nosotros() {
 
                     </h2>
 
-                    <p className="max-w-2xl mx-auto mt-4
+                    <p className="max-w-2xl mx-auto lg:mx-0 mt-margen
                                   text-secundario leading-relaxed">
 
                         En ToyRust creemos que jugar es la mejor
@@ -64,18 +66,18 @@ export default function Nosotros() {
                 </div>
 
                 {/* Ventajas de ToyRust */}
-                <div className="grid grid-cols-1 md:grid-cols-3
-                                gap-gutter mt-10">
+                <div className="grid grid-cols-1 gap-margen">
 
                     {ventajas.map(ventaja => (
                         <article
                             key={ventaja.id}
-                            className="group flex flex-col
-                                       items-center gap-4
-                                       bg-tarjeta text-center
+                            className="group flex flex-col sm:flex-row
+                                       items-center gap-margen
+                                       bg-tarjeta text-center sm:text-left
                                        border border-borde
                                        rounded-card p-gutter
                                        shadow-sm hover:shadow-lg
+                                       dark:shadow-none dark:hover:border-marca
                                        motion-safe:transition-shadow"
                         >
 
@@ -83,7 +85,7 @@ export default function Nosotros() {
                             <span
                                 aria-hidden="true"
                                 className={`${ventaja.color}
-                                            size-16 rounded-full
+                                            size-16 shrink-0 rounded-full
                                             flex items-center
                                             justify-center
                                             text-tinta text-3xl
@@ -93,20 +95,22 @@ export default function Nosotros() {
                                 {ventaja.icono}
                             </span>
 
-                            <h3 className="text-xl font-bold
-                                           group-hover:text-marca
-                                           motion-safe:transition-colors">
+                            <div>
+                                <h3 className="text-xl font-bold
+                                               group-hover:text-marca
+                                               motion-safe:transition-colors">
 
-                                {ventaja.titulo}
+                                    {ventaja.titulo}
 
-                            </h3>
+                                </h3>
 
-                            <p className="text-secundario
-                                          leading-relaxed">
+                                <p className="text-secundario
+                                              leading-relaxed">
 
-                                {ventaja.descripcion}
+                                    {ventaja.descripcion}
 
-                            </p>
+                                </p>
+                            </div>
 
                         </article>
                     ))}
