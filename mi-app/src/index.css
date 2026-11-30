@@ -1,35 +1,59 @@
 @import "tailwindcss";
 
-/* Configuración manual del modo oscuro */
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Sistema de diseño personalizado */
 @theme {
+    /* Colores de la interfaz */
+    --color-fondo: #ffffff;
+    --color-superficie: #fff8ef;
+    --color-tarjeta: #ffffff;
+    --color-texto: #241b35;
+    --color-secundario: #594e68;
+    --color-borde: #ded5e6;
 
     /* Colores de marca */
-    --color-marca: #7c3aed;
-    --color-marca-hover: #6d28d9;
-    --color-marca-claro: #c4b5fd;
+    --color-marca: #6334ac;
+    --color-marca-hover: #492180;
+    --color-acento: #f5c85b;
+    --color-tinta: #241b35;
+    --color-sobre-marca: #ffffff;
 
-    /* Modo claro */
-    --color-fondo: #ffffff;
-    --color-tarjeta: #f5f5f5;
-    --color-texto: #171717;
+    /* Colores de las categorías */
+    --color-peluche: #f9dcca;
+    --color-motor: #d1e7fa;
+    --color-espacio: #e3d6fa;
+    --color-construccion: #fbe5a1;
+    --color-naturaleza: #d3ebcb;
+    --color-tren: #f4d5e5;
 
-    /* Modo oscuro */
-    --color-fondo-oscuro: #000000;
-    --color-tarjeta-oscura: #171717;
-    --color-texto-oscuro: #f5f5f5;
+    /* Colores del botón de cambio de tema */
+    --color-boton: #171717;
+    --color-boton-texto: #ffffff;
 
     /* Tipografía */
     --font-display: "Trebuchet MS", sans-serif;
 
-    /* Espaciado personalizado */
-    --spacing-gutter: 2rem;
-
-    /* Bordes personalizados */
-    --radius-card: 1rem;
+    /* Espaciado y bordes */
+    --spacing-gutter: 1.5rem;
+    --radius-card: 1.5rem;
 
     /* Breakpoint personalizado */
     --breakpoint-3xl: 120rem;
+}
+
+/* Configuración de los colores en modo oscuro */
+.dark {
+    --color-fondo: #000000;
+    --color-superficie: #21182d;
+    --color-tarjeta: #171717;
+    --color-texto: #faf5ff;
+    --color-secundario: #d0c5dc;
+    --color-borde: #51465e;
+
+    --color-marca: #d0b5ff;
+    --color-marca-hover: #eadbff;
+    --color-sobre-marca: #24133e;
+
+    --color-boton: #ffffff;
+    --color-boton-texto: #171717;
 }

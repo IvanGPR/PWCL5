@@ -2,68 +2,147 @@ import { useState } from 'react'
 
 export default function BarraNavegador() {
 
-    const [oscuro, setOscuro] = useState(false)
+    const [oscuro, setOscuro] = useState(
+        document.documentElement.classList.contains('dark')
+    )
+
+    const [menuAbierto, setMenuAbierto] = useState(false)
 
     function toggleTema() {
-        document.documentElement.classList.toggle('dark')
-        setOscuro(!oscuro)
+        const nuevoTema = document.documentElement.classList.toggle('dark')
+        setOscuro(nuevoTema)
     }
 
+    function toggleMenu() {
+        setMenuAbierto(!menuAbierto)
+    }
+
+    const enlaces = [
+        { nombre: 'Inicio', destino: '#inicio' },
+        { nombre: 'Juguetes', destino: '#juguetes' },
+        { nombre: 'Nosotros', destino: '#nosotros' }
+    ]
+
     return (
-        <header className="bg-tarjeta dark:bg-tarjeta-oscura shadow-md">
+        <header className="sticky top-0 z-10
+                           bg-tarjeta border-b border-borde shadow-sm">
 
-            <nav className="max-w-7xl mx-auto flex flex-wrap items-center
-                            justify-between gap-4 px-4 py-4 md:px-8">
+            <nav className="max-w-7xl 3xl:max-w-screen-2xl mx-auto
+                            flex flex-wrap items-center justify-between
+                            gap-4 px-4 py-4 md:px-gutter">
 
-                <a href="#inicio"
-                   className="text-2xl font-bold text-marca
-                              dark:text-marca-claro">
+                {/* Logotipo */}
+                <a
+                    href="#inicio"
+                    className="flex items-center gap-2
+                               text-xl sm:text-2xl font-bold text-marca
+                               focus-visible:ring-2 focus-visible:ring-marca"
+                >
+                    <span className="size-10 rounded-full
+                                     flex items-center justify-center
+                                     bg-acento text-tinta"
+                          aria-hidden="true">
+                        ✦
+                    </span>
+
                     ToyRust
                 </a>
 
-                {/* Enlaces visibles desde tablet */}
-                <ul className="hidden md:flex items-center gap-6">
+                {/* Navegación de escritorio */}
+                <ul className="hidden md:flex items-center gap-gutter">
 
-                    <li>
-                        <a href="#inicio"
-                           className="hover:text-marca dark:hover:text-marca-claro">
-                            Inicio
-                        </a>
-                    </li>
+                    {enlaces.map(enlace => (
+                        <li key={enlace.destino}>
 
-                    <li>
-                        <a href="#juguetes"
-                           className="hover:text-marca dark:hover:text-marca-claro">
-                            Juguetes
-                        </a>
-                    </li>
+                            <a
+                                href={enlace.destino}
+                                className="font-semibold
+                                           hover:text-marca
+                                           focus-visible:ring-2
+                                           focus-visible:ring-marca
+                                           motion-safe:transition-colors"
+                            >
+                                {enlace.nombre}
+                            </a>
 
-                    <li>
-                        <a href="#nosotros"
-                           className="hover:text-marca dark:hover:text-marca-claro">
-                            Nosotros
-                        </a>
-                    </li>
+                        </li>
+                    ))}
 
                 </ul>
 
-                {/* Botón para cambiar el tema */}
-                <button
-                    onClick={toggleTema}
-                    aria-label="Modo oscuro"
-                    aria-pressed={oscuro}
-                    className="min-h-11 px-4 py-2 rounded-lg
-                               bg-black text-white
-                               dark:bg-white dark:text-black
-                               cursor-pointer font-semibold
-                               hover:opacity-80
-                               focus-visible:ring-2
-                               focus-visible:ring-marca
-                               dark:focus-visible:ring-marca-claro
-                               motion-safe:transition-colors"
+                {/* Botones de la navegación */}
+                <div className="flex items-center gap-2">
+
+                    {/* Cambio de tema */}
+                    <button
+                        type="button"
+                        onClick={toggleTema}
+                        aria-pressed={oscuro}
+                        aria-label="Modo oscuro"
+                        className="min-h-11 px-3 sm:px-4
+                                   rounded-full cursor-pointer
+                                   bg-boton text-boton-texto
+                                   text-sm font-semibold
+                                   hover:opacity-80
+                                   focus-visible:ring-2
+                                   focus-visible:ring-marca
+                                   motion-safe:transition"
+                    >
+                        <span aria-hidden="true">
+                            {oscuro ? '☀ Claro' : '☾ Oscuro'}
+                        </span>
+                    </button>
+
+                    {/* Menú hamburguesa */}
+                    <button
+                        type="button"
+                        onClick={toggleMenu}
+                        aria-expanded={menuAbierto}
+                        aria-controls="menu-movil"
+                        aria-label={
+                            menuAbierto ? 'Cerrar menú' : 'Abrir menú'
+                        }
+                        className="md:hidden size-11
+                                   flex items-center justify-center
+                                   rounded-full border border-borde
+                                   text-xl cursor-pointer
+                                   hover:bg-superficie
+                                   focus-visible:ring-2
+                                   focus-visible:ring-marca"
+                    >
+                        {menuAbierto ? '✕' : '☰'}
+                    </button>
+
+                </div>
+
+                {/* Navegación móvil */}
+                <ul
+                    id="menu-movil"
+                    className={`${menuAbierto ? 'flex' : 'hidden'}
+                                md:hidden w-full flex-col gap-2
+                                border-t border-borde pt-4`}
                 >
-                    {oscuro ? 'Modo claro' : 'Modo oscuro'}
-                </button>
+
+                    {enlaces.map(enlace => (
+                        <li key={enlace.destino}>
+
+                            <a
+                                href={enlace.destino}
+                                onClick={() => setMenuAbierto(false)}
+                                className="block min-h-11 px-4 py-3
+                                           rounded-card font-semibold
+                                           hover:bg-superficie
+                                           hover:text-marca
+                                           focus-visible:ring-2
+                                           focus-visible:ring-marca"
+                            >
+                                {enlace.nombre}
+                            </a>
+
+                        </li>
+                    ))}
+
+                </ul>
 
             </nav>
 
