@@ -18,7 +18,7 @@
     --color-tinta: #241b35;
     --color-sobre-marca: #ffffff;
 
-    /* Colores de las categorías */
+    /* Colores de las categorias */
     --color-peluche: #f9dcca;
     --color-motor: #d1e7fa;
     --color-espacio: #e3d6fa;
@@ -26,11 +26,11 @@
     --color-naturaleza: #d3ebcb;
     --color-tren: #f4d5e5;
 
-    /* Colores del botón de cambio de tema */
+    /* Colores del boton de cambio de tema */
     --color-boton: #171717;
     --color-boton-texto: #ffffff;
 
-    /* Tipografía */
+    /* Tipografia */
     --font-display: "Trebuchet MS", sans-serif;
 
     /* Espaciado y bordes */
@@ -40,7 +40,7 @@
     /* Breakpoint personalizado */
     --breakpoint-3xl: 120rem;
 
-    /* Animación personalizada */
+    /* Animacion personalizada */
     --animate-entrada: entrada 0.8s ease-out;
 
     @keyframes entrada {
@@ -56,7 +56,7 @@
     }
 }
 
-/* Configuración de los colores en modo oscuro */
+/* Configuracion de los colores en modo oscuro */
 .dark {
     --color-fondo: #000000;
     --color-superficie: #21182d;
