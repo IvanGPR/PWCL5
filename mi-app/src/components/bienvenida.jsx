@@ -89,11 +89,11 @@ export default function Bienvenida() {
 
                         <span
                             aria-hidden="true"
-                            className="text-7xl sm:text-8xl
-                                       lg:text-9xl
-                                       motion-safe:transition-transform
-                                       motion-safe:hover:scale-105
-                                       duration-300"
+                            className="text-7xl sm:text-8xl lg:text-9xl
+                                    motion-safe:animate-entrada
+                                    motion-safe:transition-transform
+                                    motion-safe:hover:scale-105
+                                    duration-300"
                         >
                             🧸
                         </span>

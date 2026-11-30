@@ -3,16 +3,21 @@ import { useState } from 'react'
 export default function BarraNavegador() {
 
     const [oscuro, setOscuro] = useState(
-        document.documentElement.classList.contains('dark')
+        () => document.documentElement.classList.contains('dark')
     )
 
     const [menuAbierto, setMenuAbierto] = useState(false)
 
+    /* Cambiar y guardar el tema */
     function toggleTema() {
         const nuevoTema = document.documentElement.classList.toggle('dark')
+
         setOscuro(nuevoTema)
+
+        localStorage.setItem('tema', nuevoTema ? 'dark' : 'light')
     }
 
+    /* Abrir o cerrar el menú móvil */
     function toggleMenu() {
         setMenuAbierto(!menuAbierto)
     }
@@ -38,10 +43,12 @@ export default function BarraNavegador() {
                                text-xl sm:text-2xl font-bold text-marca
                                focus-visible:ring-2 focus-visible:ring-marca"
                 >
-                    <span className="size-10 rounded-full
-                                     flex items-center justify-center
-                                     bg-acento text-tinta"
-                          aria-hidden="true">
+                    <span
+                        aria-hidden="true"
+                        className="size-10 rounded-full
+                                   flex items-center justify-center
+                                   bg-acento text-tinta"
+                    >
                         ✦
                     </span>
 
@@ -70,15 +77,14 @@ export default function BarraNavegador() {
 
                 </ul>
 
-                {/* Botones de la navegación */}
+                {/* Botones de navegación */}
                 <div className="flex items-center gap-2">
 
-                    {/* Cambio de tema */}
+                    {/* Botón de cambio de tema */}
                     <button
                         type="button"
                         onClick={toggleTema}
                         aria-pressed={oscuro}
-                        aria-label="Modo oscuro"
                         className="min-h-11 px-3 sm:px-4
                                    rounded-full cursor-pointer
                                    bg-boton text-boton-texto
@@ -91,9 +97,13 @@ export default function BarraNavegador() {
                         <span aria-hidden="true">
                             {oscuro ? '☀ Claro' : '☾ Oscuro'}
                         </span>
+
+                        <span className="sr-only">
+                            Modo oscuro
+                        </span>
                     </button>
 
-                    {/* Menú hamburguesa */}
+                    {/* Botón del menú hamburguesa */}
                     <button
                         type="button"
                         onClick={toggleMenu}
