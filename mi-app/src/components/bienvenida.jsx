@@ -45,7 +45,7 @@ export default function Bienvenida() {
 
                     </p>
 
-                    {/* Enlace al catálogo */}
+                    {/* Enlace al catalogo */}
                     <a
                         href="#juguetes"
                         className="inline-flex items-center
@@ -64,7 +64,7 @@ export default function Bienvenida() {
                         <span aria-hidden="true">→</span>
                     </a>
 
-                    {/* Características */}
+                    {/* Caracteristicas empresa */}
                     <div className="flex flex-wrap items-center
                                     justify-center md:justify-start
                                     gap-margen mt-gutter text-sm text-secundario">

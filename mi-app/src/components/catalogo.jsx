@@ -12,7 +12,7 @@ export default function Catalogo() {
                        scroll-mt-32"
         >
 
-            {/* Cabecera del catálogo */}
+            {/* Cabecera del catalogo */}
             <div className="flex flex-col md:flex-row
                             md:items-end md:justify-between
                             gap-gutter mb-gutter">
@@ -53,7 +53,7 @@ export default function Catalogo() {
 
             </div>
 
-            {/* Cuadrícula responsive de juguetes */}
+            {/* Cuadricula responsive de juguetes */}
             <div className="grid grid-cols-1
                             md:grid-cols-2 lg:grid-cols-3
                             gap-gutter 3xl:gap-8">

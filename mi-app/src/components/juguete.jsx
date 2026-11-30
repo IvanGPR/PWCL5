@@ -20,7 +20,7 @@ export default function Juguete({
                              h-48 sm:h-56 lg:h-64
                              flex items-center justify-center p-gutter`}>
 
-                {/* Categoría del juguete */}
+                {/* Categoria del juguete */}
                 <span className="absolute top-margen left-margen
                                  bg-fondo text-texto dark:bg-tarjeta
                                  rounded-full px-3 py-1
@@ -40,7 +40,7 @@ export default function Juguete({
 
             </div>
 
-            {/* Información del juguete */}
+            {/* Informacion del juguete */}
             <div className="flex flex-col grow gap-compacto p-gutter">
 
                 <h3 className="text-xl font-bold

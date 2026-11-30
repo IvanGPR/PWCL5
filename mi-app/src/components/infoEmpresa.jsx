@@ -36,7 +36,7 @@ export default function Nosotros() {
                             grid grid-cols-1 lg:grid-cols-2
                             items-center gap-gutter">
 
-                {/* Presentación de la tienda */}
+                {/* Presentacion de la tienda */}
                 <div className="text-center lg:text-left">
 
                     <span className="text-sm font-bold

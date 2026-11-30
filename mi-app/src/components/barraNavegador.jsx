@@ -17,7 +17,7 @@ export default function BarraNavegador() {
         localStorage.setItem('tema', nuevoTema ? 'dark' : 'light')
     }
 
-    /* Abrir o cerrar el menú móvil */
+    /* Abrir o cerrar el menu movil */
     function toggleMenu() {
         setMenuAbierto(!menuAbierto)
     }
@@ -56,7 +56,7 @@ export default function BarraNavegador() {
                         ToyRust
                     </a>
 
-                    {/* Navegación de escritorio */}
+                    {/* Navegacion de escritorio */}
                     <ul className="hidden md:flex items-center gap-gutter">
 
                         {enlaces.map(enlace => (
@@ -78,10 +78,10 @@ export default function BarraNavegador() {
 
                     </ul>
 
-                    {/* Botones de navegación */}
+                    {/* Botones de navegacion */}
                     <div className="flex items-center gap-compacto">
 
-                        {/* Botón de cambio de tema */}
+                        {/* Boton de cambio de tema */}
                         <button
                             type="button"
                             onClick={toggleTema}
@@ -133,7 +133,7 @@ export default function BarraNavegador() {
 
                 </div>
 
-                {/* Navegación móvil */}
+                {/* Navegación movil */}
                 <ul
                     id="menu-movil"
                     className={`${menuAbierto ? 'flex' : 'hidden'}

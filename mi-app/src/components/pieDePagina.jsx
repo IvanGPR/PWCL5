@@ -22,7 +22,7 @@ export default function PiePagina() {
 
                 </div>
 
-                {/* Derechos de autor */}
+                {/* Derechos de autor de la empresa */}
                 <p className="text-sm text-secundario">
 
                     2026 ToyRust. Todos los derechos reservados.
