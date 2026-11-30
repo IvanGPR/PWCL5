@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260"><ellipse cx="160" cy="236" rx="110" ry="9" fill="#241b35" opacity=".12"/><path d="M49 174q45 5 69-36l35-14 24-58q12-38 59-31 33 5 38 31l-6 22-52 10-10 53q-3 27-35 44H92z" fill="#67a95e" stroke="#386e43" stroke-width="5" stroke-linejoin="round"/><path d="M120 144l-5-31 20 12 6-32 17 16 8-34 15 20" fill="#f5c85b" stroke="#386e43" stroke-width="3"/><ellipse cx="166" cy="165" rx="40" ry="28" fill="#cde6a5"/><path d="M121 177l-9 48h42l10-45m34-4 10 49h37l-22-58" fill="#4c8b50" stroke="#386e43" stroke-width="4" stroke-linejoin="round"/><circle cx="239" cy="61" r="7" fill="#241b35"/><path d="M250 82h18" stroke="#386e43" stroke-width="3"/><path d="M203 121l26 13-5 12" fill="none" stroke="#386e43" stroke-width="7" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none">
+    <ellipse cx="160" cy="188" rx="76" ry="10" fill="#AFC49D" />
+    <!-- Placas dorsales -->
+    <path d="M91 125 L88 100 L112 112 L119 82 L141 99 L151 65 L174 91 L187 59 L207 86" fill="#F5C85B" stroke="#3D7B45" stroke-width="3" stroke-linejoin="round" />
+    <!-- Patas traseras -->
+    <path d="M128 145 L119 180 H153 L163 145 M194 142 L200 180 H231 L221 138" fill="#4A8D49" stroke="#3D7B45" stroke-width="4" stroke-linejoin="round" />
+    <!-- Silueta continua de cola, cuerpo y cabeza -->
+    <path d="M48 143 C79 143 94 124 110 110 C130 91 155 85 181 93 C193 96 200 91 205 77 C212 54 234 43 257 48 C280 51 292 68 286 88 Q284 101 269 102 L244 104 C239 132 223 151 194 157 Q157 166 122 154 C91 159 65 153 48 143 Z" fill="#78B865" stroke="#3D7B45" stroke-width="4" stroke-linejoin="round" />
+    <ellipse cx="173" cy="133" rx="34" ry="23" fill="#C8E0A8" />
+    <path d="M133 145 L126 180 H161 L170 148" fill="#67A35A" stroke="#3D7B45" stroke-width="4" stroke-linejoin="round" />
+    <path d="M210 120 L228 129 L222 140" stroke="#3D7B45" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="258" cy="70" r="6" fill="#2E1F4F" />
+    <circle cx="260" cy="68" r="2" fill="white" />
+    <path d="M260 91 Q272 97 284 88" stroke="#3D7B45" stroke-width="3" stroke-linecap="round" />
+</svg>

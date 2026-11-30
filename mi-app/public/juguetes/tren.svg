@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260"><ellipse cx="160" cy="236" rx="110" ry="9" fill="#241b35" opacity=".12"/><rect x="30" y="179" width="260" height="21" rx="7" fill="#6334ac"/><rect x="45" y="105" width="83" height="76" rx="8" fill="#e95749"/><rect x="56" y="116" width="43" height="39" rx="5" fill="#d1e7fa"/><path d="M33 105h106l-12-19H45z" fill="#6334ac"/><rect x="125" y="128" width="118" height="52" rx="25" fill="#559bcc"/><rect x="204" y="86" width="22" height="47" rx="5" fill="#e5ad37"/><rect x="198" y="82" width="34" height="12" rx="4" fill="#6334ac"/><path d="M244 151l35 29h-38z" fill="#e95749"/><g fill="#35283b"><circle cx="78" cy="204" r="26"/><circle cx="166" cy="204" r="26"/><circle cx="238" cy="204" r="26"/></g><g fill="#f5c85b"><circle cx="78" cy="204" r="12"/><circle cx="166" cy="204" r="12"/><circle cx="238" cy="204" r="12"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none">
+    <!-- Sombra -->
+    <ellipse cx="160" cy="188" rx="104" ry="10" fill="#D5BFCC" />
+    <!-- Chimenea conectada a la caldera -->
+    <rect x="210" y="66" width="19" height="51" rx="4" fill="#E2AA34" />
+    <rect x="203" y="58" width="33" height="13" rx="4" fill="#6C3BC1" />
+    <!-- Cabina -->
+    <rect x="83" y="84" width="75" height="70" rx="10" fill="#EB5B4F" />
+    <path d="M75 85 L87 66 H154 L166 85 Z" fill="#6C3BC1" stroke-linejoin="round" />
+    <rect x="96" y="97" width="44" height="35" rx="6" fill="#CBE6F7" />
+    <!-- Caldera unida a la cabina -->
+    <rect x="145" y="107" width="107" height="48" rx="24" fill="#5A95C8" />
+    <path d="M166 116 H222" stroke="#91C5E7" stroke-width="5" stroke-linecap="round" />
+    <!-- Frontal y base -->
+    <path d="M244 125 L273 151 H240 Z" fill="#EB5B4F" />
+    <rect x="68" y="148" width="207" height="19" rx="6" fill="#6C3BC1" />
+    <!-- Ruedas -->
+    <circle cx="108" cy="166" r="22" fill="#2E1F4F" />
+    <circle cx="108" cy="166" r="11" fill="#F5C85B" />
+    <circle cx="177" cy="168" r="20" fill="#2E1F4F" />
+    <circle cx="177" cy="168" r="10" fill="#F5C85B" />
+    <circle cx="236" cy="168" r="20" fill="#2E1F4F" />
+    <circle cx="236" cy="168" r="10" fill="#F5C85B" />
+</svg>

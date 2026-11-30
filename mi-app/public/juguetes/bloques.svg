@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260"><ellipse cx="160" cy="236" rx="110" ry="9" fill="#241b35" opacity=".12"/><g stroke-linejoin="round" stroke-width="3"><path d="M38 154l80-38 80 38v65H38z" fill="#e95749" stroke="#ab3c35"/><path d="M38 154l80 37 80-37-80-38z" fill="#fa8977" stroke="#ab3c35"/><path d="M118 191v28" stroke="#ab3c35"/><path d="M143 109l67-32 67 32v82l-67 32-67-32z" fill="#559bcc" stroke="#3673a5"/><path d="M143 109l67 33 67-33-67-32z" fill="#92c9ef" stroke="#3673a5"/><path d="M210 142v81" stroke="#3673a5"/><path d="M83 73l62-30 62 30v67l-62 30-62-30z" fill="#e5ad37" stroke="#ac7920"/><path d="M83 73l62 31 62-31-62-30z" fill="#fbd26c" stroke="#ac7920"/><path d="M145 104v66" stroke="#ac7920"/></g><g fill="#fff0b2"><ellipse cx="129" cy="69" rx="12" ry="6"/><ellipse cx="161" cy="69" rx="12" ry="6"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none">
+    <!-- Sombra -->
+    <ellipse cx="160" cy="188" rx="86" ry="10" fill="#D7C98A" />
+
+    <!-- Bloque rojo -->
+    <g stroke="#C6493F" stroke-width="3" stroke-linejoin="round">
+        <polygon points="78,124 128,98 178,124 128,150" fill="#F57C6C" />
+        <polygon points="78,124 78,166 128,192 128,150" fill="#E85A4A" />
+        <polygon points="128,150 178,124 178,166 128,192" fill="#D94A3E" />
+    </g>
+
+    <!-- Bloque azul -->
+    <g stroke="#3C79AF" stroke-width="3" stroke-linejoin="round">
+        <polygon points="145,96 196,70 253,99 202,126" fill="#8BC1EA" />
+        <polygon points="145,96 145,152 202,181 202,126" fill="#5C99CD" />
+        <polygon points="202,126 253,99 253,152 202,181" fill="#4B89C0" />
+    </g>
+
+    <!-- Bloque amarillo -->
+    <g stroke="#B88422" stroke-width="3" stroke-linejoin="round">
+        <polygon points="126,52 165,32 206,53 166,75" fill="#F6D16A" />
+        <polygon points="126,52 126,110 166,131 166,75" fill="#E0AE37" />
+        <polygon points="166,75 206,53 206,109 166,131" fill="#D29D2E" />
+    </g>
+    <!-- Tetones -->
+    <ellipse cx="152" cy="48" rx="11" ry="6" fill="#FCE89B" />
+    <ellipse cx="180" cy="48" rx="11" ry="6" fill="#FCE89B" />
+</svg>
